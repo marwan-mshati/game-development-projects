@@ -1,6 +1,6 @@
 # Unity: FPS shooting range
 
-An individual coursework project (Unity 6): a first-person shooting range with a menu flow.
+Individual coursework (Unity 6): a first-person shooting range with weapon handling, AI targets and a complete menu flow.
 
 | File | What it does |
 |---|---|
@@ -11,4 +11,4 @@ An individual coursework project (Unity 6): a first-person shooting range with a
 | `Assets/PlayerMovment.cs`, `Assets/MouseLook.cs` | CharacterController movement and mouse-look |
 | `Assets/SoundManger.cs`, `Assets/sound.cs` | A simple named-sound manager |
 
-The weapon models, shooting-range environment, Unity Particle Pack, animations and menu artwork are third-party and not included.
+The weapon models, environment, particle effects, animations and menu artwork are licensed third-party content and are not included.

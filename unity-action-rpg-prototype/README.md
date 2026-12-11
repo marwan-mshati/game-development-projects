@@ -1,6 +1,6 @@
 # Unity: action RPG prototype
 
-An individual coursework project (Unity 6): a third-person action prototype.
+Individual coursework (Unity 6): a third-person action prototype combining NavMesh AI, combat and physics-based interaction.
 
 | File | What it does |
 |---|---|
@@ -11,4 +11,4 @@ An individual coursework project (Unity 6): a third-person action prototype.
 | `Assets/Scripts/HealthBar.cs` | UI slider wrapper for health |
 | `Assets/SimpleBarrowGrabDragger.cs` | Physics interaction: grab a wheelbarrow handle (E) and pull it with a damped spring force applied at the grip point (`AddForceAtPosition`), plus yaw torque to steer it |
 
-The environment, characters, animations and portal effects are third-party Asset Store content and are not included. `MouseLook.cs` and `PlayerManger.cs` are reused from my FPS project.
+The environment, characters, animations and portal effects are licensed Asset Store content and are not included.

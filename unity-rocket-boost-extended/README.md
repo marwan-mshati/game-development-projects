@@ -10,4 +10,4 @@ This started from the **GameDev.tv "Project Boost"** course project, a physics r
 | `Assets/Scripts/ScoreManager.cs` | A persistent singleton (`DontDestroyOnLoad`, re-binds on `sceneLoaded`). The score has a completion bonus, a time bonus and a bonus for remaining fuel. The best score is saved with `PlayerPrefs` |
 | `Assets/Scripts/Moving.cs` | Moving and rotating obstacle platforms |
 
-The course assets, space skyboxes, asteroid and planet packs are not included (third-party; several files exceed 100 MB).
+The course art, skyboxes and asteroid and planet packs are third-party content and are not included.

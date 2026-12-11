@@ -1,6 +1,6 @@
 # Unity: camera modes, physics interaction and Shader Graph
 
-An individual graphics assignment (Unity 6, URP): a small 3D environment explored with one player controller.
+Individual graphics assignment (Unity 6, URP): a 3D environment explored with a single player controller that supports three camera modes, physics interaction and script-driven Shader Graph materials.
 
 | File | What it does |
 |---|---|
@@ -9,4 +9,4 @@ An individual graphics assignment (Unity 6, URP): a small 3D environment explore
 | `Assets/Scripts/ChangingColor.cs` | Changes an exposed Shader Graph colour property on a material instance at runtime (key X) |
 | `Assets/Materials and shaders/*.shadergraph` | Two Shader Graph materials I authored (an animated colour-change shader and a static one) |
 
-The scene, models, animations and baked lighting are not included. They depend on third-party Asset Store packs, and the lightmaps alone are about 270 MB.
+The scene, models, animations and baked lighting depend on licensed Asset Store packs and are not included.
