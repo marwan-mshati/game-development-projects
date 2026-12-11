@@ -1,0 +1,9 @@
+* text=auto
+*.cs text diff=csharp
+*.cpp text diff=cpp
+*.h text diff=cpp
+*.shader text
+*.shadergraph text
+*.meta text
+*.uasset binary
+*.png binary

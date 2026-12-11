@@ -1,0 +1,21 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.apk
+*.unitypackage
+.vs/
+.vscode/
+# Unreal generated
+Saved/
+Intermediate/
+Binaries/
+DerivedDataCache/
+.idea/
+.DS_Store
