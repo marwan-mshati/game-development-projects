@@ -1,6 +1,6 @@
 # Game Development Projects (Unreal Engine 5 C++ and Unity C#)
 
-Gameplay programming from the game-development courses of my BSc in Computer Science (Video Game Development specialisation). All projects are individual coursework. The emphasis is on engine architecture: the Unreal gameplay framework and reflection system, physics queries, navigation and AI, event-driven design, rendering features and AR tracking. My graduation project has its own repository: [bloodline-rpg](https://github.com/marwan-1246/bloodline-rpg).
+Gameplay programming from the game-development courses of my BSc in Computer Science (Video Game Development specialisation). All projects are individual coursework. The emphasis is on engine architecture: the Unreal gameplay framework and reflection system, physics queries, navigation and AI, event-driven design, rendering features and AR tracking. My graduation project has its own repository: [bloodline-rpg](https://github.com/marwan-mshati/bloodline-rpg).
 
 | Folder | Engine | Highlights |
 |---|---|---|
